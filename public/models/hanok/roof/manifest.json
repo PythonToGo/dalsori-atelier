@@ -1,0 +1,65 @@
+{
+  "generator": "tools/blender/generate_hanok_roof.py",
+  "assets": [
+    {
+      "dimensions": {
+        "width": 4.0,
+        "depth": 1.75,
+        "height": 1.5
+      },
+      "materials": [
+        "DALSORI_RoofTile",
+        "DALSORI_Timber_Dark"
+      ],
+      "triangles": 244,
+      "root_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "file": "hanok_roof_straight_A.glb"
+    },
+    {
+      "dimensions": {
+        "width": 1.75,
+        "depth": 1.75,
+        "height": 1.3
+      },
+      "materials": [
+        "DALSORI_RoofTile",
+        "DALSORI_Timber_Dark"
+      ],
+      "triangles": 80,
+      "root_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "file": "hanok_roof_ridge_A.glb"
+    }
+  ]
+}

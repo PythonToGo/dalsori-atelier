@@ -1,0 +1,35 @@
+{
+  "generator": "tools/blender/generate_hanok_openings.py",
+  "assets": [
+    {
+      "dimensions": {
+        "width": 1.0,
+        "height": 2.1,
+        "depth": 0.1
+      },
+      "materials": [
+        "DALSORI_BlackMetal",
+        "DALSORI_Timber_Dark"
+      ],
+      "triangles": 528,
+      "root_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "file": "hanok_door_A.glb"
+    }
+  ]
+}

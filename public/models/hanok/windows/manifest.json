@@ -1,0 +1,35 @@
+{
+  "generator": "tools/blender/generate_hanok_openings.py",
+  "assets": [
+    {
+      "dimensions": {
+        "width": 1.5,
+        "height": 1.5,
+        "depth": 0.1
+      },
+      "materials": [
+        "DALSORI_Hanji",
+        "DALSORI_Timber_Dark"
+      ],
+      "triangles": 716,
+      "root_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "file": "hanok_window_lattice_A.glb"
+    }
+  ]
+}
